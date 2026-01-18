@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS to_do_list
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE to_do_list;
+
+DROP TABLE IF EXISTS todo;
+CREATE TABLE todo (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    task VARCHAR(255) NOT NULL,
+    completed TINYINT DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    due_date DATETIME NULL,
+    completed_at TIMESTAMP NULL
+);
+    
